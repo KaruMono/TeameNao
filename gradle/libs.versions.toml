@@ -1,0 +1,24 @@
+[versions]
+agp = "9.3.1"
+kotlin = "2.3.20"
+compileSdk = "36"
+minSdk = "29"
+compose = "1.10.4"
+
+[libraries]
+activity-compose = "androidx.activity:activity-compose:1.12.3"
+appcompat = "androidx.appcompat:appcompat:1.7.0"
+compose-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "compose" }
+compose-ui = { module = "androidx.compose.ui:ui", version.ref = "compose" }
+compose-icons = "androidx.compose.material:material-icons-extended:1.7.8"
+compose-material3 = "androidx.compose.material3:material3:1.4.0"
+documentfile = "androidx.documentfile:documentfile:1.0.1"
+lifecycle-compose = "androidx.lifecycle:lifecycle-runtime-compose:2.10.0"
+miuix = "top.yukonga.miuix.kmp:miuix:0.8.8"
+room = "androidx.room:room-ktx:2.7.2"
+junit = "junit:junit:4.13.2"
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

@@ -1,0 +1,46 @@
+# Local workspace
+.idea/
+.gradle/
+.kotlin/
+.cxx/
+build/
+out/
+dist/
+local.properties
+*.iml
+*.log
+.env
+.env.*
+
+# Signing and private configuration
+signing/
+*.key
+*.keystore
+*.p12
+*.jks
+*.pem
+*.enc
+*.pfx
+*.properties
+google-services.json
+
+# Binaries and archives
+*.apk
+*.aab
+*.aar
+*.so
+*.dll
+*.exe
+*.jar
+*.dex
+*.class
+*.zip
+*.7z
+*.rar
+*.xp3
+*.pfs
+
+# Android Studio project metadata
+!/gradle.properties
+!/gradle/wrapper/gradle-wrapper.properties
+!/gradle/wrapper/gradle-wrapper.jar
