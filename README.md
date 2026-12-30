@@ -1,5 +1,10 @@
 # 茶杯屋
 
+[![最近提交](https://img.shields.io/github/last-commit/KaruMono/TeameNao?style=flat)](https://github.com/KaruMono/TeameNao/commits/main/)
+[![GitHub Stars](https://img.shields.io/github/stars/KaruMono/TeameNao?style=flat)](https://github.com/KaruMono/TeameNao/stargazers)
+[![GPL-3.0 许可证](https://img.shields.io/github/license/KaruMono/TeameNao?style=flat)](LICENSE)
+[![Telegram 群组 SharottoChat](https://img.shields.io/badge/Telegram-SharottoChat-26A5E4?logo=telegram&logoColor=white&style=flat)](https://t.me/SharottoChat)
+
 茶杯屋是一款 Android Galgame 播放器，支持 KR2（Kirikiroid2）、ONS 和 TYR。游戏下载完成后，茶杯屋会解压资源、识别启动文件并加入游戏库。APK 由 Android 系统安装。
 
 ## 播放器
@@ -37,5 +42,7 @@ KR2、ONS 和 TYR 共用一套悬浮菜单。[GameControls](player/src/main/kotl
 [开发笔记](docs/source-guide.md) 里有启动文件排序示例、ONS 触控坐标换算和渲染细节。
 
 ## 来源与许可
+
+茶杯屋采用 [GNU 通用公共许可证第 3 版（GPL-3.0）](LICENSE)。
 
 游戏库和引擎适配代码来自 [Tyranor](https://github.com/SIRENA-Core/Tyranor-Next/tree/301ee11b0beb39bb93c3c9316950e238ec3b8bbc)，遵循 [GPL-3.0-or-later](licenses/tyranor-next/LICENSE)。画质增强着色器改编自 [Anime4K Restore CNN S](https://github.com/bloc97/Anime4K/blob/master/glsl/Restore/Anime4K_Restore_CNN_S.glsl)，采用 [MIT 许可](player/src/main/assets/anime4k/LICENSE.txt)。另见[第三方声明](licenses/tyranor-next/THIRD_PARTY_NOTICES.md)。
